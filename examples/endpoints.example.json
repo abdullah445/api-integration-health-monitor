@@ -1,0 +1,1 @@
+[{"name":"crm-sync","url":"https://example.com/api/crm/health"},{"name":"payment-webhook","url":"https://example.com/api/payments/health"},{"name":"shipping-rates","url":"https://example.com/api/shipping/health"}]
